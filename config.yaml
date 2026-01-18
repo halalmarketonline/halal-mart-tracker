@@ -1,0 +1,14 @@
+credentials:
+  usernames:
+    Hamza:
+      email: hamza.mec.edu@gmail.com
+      name: MuhammadHamza
+      password: Halalmart@12345
+    AliDiltaj:
+      email: alidiltaj@gmail.com
+      name: AliDiltaj
+      password: Halalmart@12345
+cookie:
+  expiry_days: 30
+  key: H1L1LM1RKETONLINE  # This is fine, but make it even more unique/random if possible for security
+  name: halal_mart_cookie
